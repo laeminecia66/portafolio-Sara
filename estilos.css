@@ -1,0 +1,257 @@
+:root {
+  --amarillo: #ffe600;
+  --rosado: #ff2a85;
+  --celeste: #00d2ff;
+  --tinta: #14111f;
+  --blanco: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  background-color: var(--celeste);
+  background-image:
+    radial-gradient(circle at 12% 15%, var(--amarillo) 0%, transparent 32%),
+    radial-gradient(circle at 88% 82%, var(--rosado) 0%, transparent 35%);
+  min-height: 100vh;
+  color: var(--tinta);
+  padding: 24px 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* Barra superior */
+.barra-superior {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--tinta);
+  color: var(--amarillo);
+  padding: 14px 22px;
+  border-radius: 16px;
+  box-shadow: 6px 6px 0px var(--rosado);
+  margin-bottom: 32px;
+}
+
+.marca {
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  font-size: 1.05rem;
+}
+
+.tag-ciudad {
+  background-color: var(--celeste);
+  color: var(--tinta);
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+/* Layout asimétrico */
+.escenario {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.perfil-principal {
+  background-color: var(--blanco);
+  border: 3px solid var(--tinta);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 10px 10px 0px var(--tinta);
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+
+.marco-foto {
+  position: relative;
+  width: 190px;
+  height: 230px;
+  flex-shrink: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 3px solid var(--tinta);
+  background-color: var(--amarillo);
+  box-shadow: 6px 6px 0px var(--rosado);
+  transform: rotate(-2deg);
+  transition: transform 0.25s ease;
+}
+
+.marco-foto:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+
+.marco-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.respaldo-foto {
+  display: none;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--tinta);
+  background: linear-gradient(150deg, var(--amarillo), var(--rosado));
+}
+
+.pildora-edad {
+  display: inline-block;
+  background-color: var(--amarillo);
+  border: 2px solid var(--tinta);
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.datos-sara h1 {
+  font-size: 2.2rem;
+  line-height: 1.1;
+  margin-bottom: 6px;
+}
+
+.datos-sara h1 span {
+  display: block;
+  font-size: 1.15rem;
+  color: var(--rosado);
+  font-weight: 800;
+  margin-top: 4px;
+}
+
+.ubicacion {
+  font-weight: 700;
+  color: #3a3452;
+  margin-bottom: 14px;
+}
+
+.carrera {
+  font-size: 1.02rem;
+  line-height: 1.5;
+  background-color: #fffbe0;
+  border-left: 5px solid var(--rosado);
+  padding: 12px 14px;
+  border-radius: 0 12px 12px 0;
+}
+
+/* Tarjeta lateral */
+.tarjeta-hobby {
+  background-color: var(--amarillo);
+  border: 3px solid var(--tinta);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 10px 10px 0px var(--rosado);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.etiqueta-cebra {
+  align-self: flex-start;
+  background-color: var(--rosado);
+  color: var(--blanco);
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 4px 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.tarjeta-hobby h2 {
+  font-size: 1.7rem;
+  margin-bottom: 10px;
+}
+
+.tarjeta-hobby > p {
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.bloque-playlists {
+  background-color: var(--blanco);
+  border: 2.5px solid var(--tinta);
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.bloque-playlists h3 {
+  font-size: 1rem;
+  margin-bottom: 12px;
+  color: var(--tinta);
+}
+
+.lista-musicas {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lista-musicas li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #e6fbff;
+  border: 2px solid var(--tinta);
+  border-radius: 10px;
+  padding: 8px 12px;
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.lista-musicas li span {
+  background-color: var(--rosado);
+  color: var(--blanco);
+  font-weight: 900;
+  font-size: 0.8rem;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+/* Pie */
+.pie {
+  margin-top: 32px;
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 860px) {
+  .escenario {
+    grid-template-columns: 1fr;
+  }
+
+  .perfil-principal {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .carrera {
+    border-left: none;
+    border-top: 4px solid var(--rosado);
+    border-radius: 12px;
+  }
+
+  .tarjeta-hobby .etiqueta-cebra {
+    align-self: center;
+  }
+}
